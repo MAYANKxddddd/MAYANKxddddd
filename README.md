@@ -1,18 +1,23 @@
-# 💫 About Me:
-🚀 AI/ML Enthusiast | B.Tech Student<br><br>Passionate about building intelligent systems using Machine Learning and Deep Learning.<br>I enjoy solving real-world problems through data-driven approaches and continuously learning new technologies.<br><br>🔹 Interested in: Artificial Intelligence, Deep Learning, Computer Vision<br>🔹 Currently learning: Advanced ML models & real-world deployment<br>🔹 Tech stack: Python, Java, TensorFlow, Scikit-learn<br>🔹 Open to: Internships, collaborations, and innovative projects<br><br>“Turning ideas into intelligent solutions.”<br>
+# Hi, I'm Mayank
 
+I build AI agents and the checks that keep them honest: agent security, evaluation, and approval steps
+before anything irreversible happens. I'm a third-year B.Tech CSE student at RV University, Bengaluru,
+and a former AI/ML intern at Echelon Edge.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.xx_.mayank._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Mayank Patre) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@MAYANK PATRE) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:myankpatre@gmail.com) 
+**Looking for AI/ML internships.** [LinkedIn](https://www.linkedin.com/in/mayank-patre-877111361) · [Email](mailto:myankpatre@gmail.com)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=MAYANKxddddd&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=MAYANKxddddd&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=MAYANKxddddd&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
----
-[![](https://komarev.com/ghpvc/?username=MAYANKxddddd&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What it does | Measured result |
+|---|---|---|
+| [**Turncoat**](https://github.com/MAYANKxddddd/turncoat) | Stops an AI agent that hidden instructions have turned against its user, before the harmful tool call runs | 0.937 AUROC on 2,686 AgentDojo runs, with no training on that benchmark |
+| [**Pinproof**](https://github.com/MAYANKxddddd/pinproof) | Finds functions and arguments in AI-written Python that don't exist in your pinned library versions | 95.8% precision and 91.6% recall on missing names, across 8 unseen libraries |
+| [**GST Invoice Agent**](https://github.com/MAYANKxddddd/gst-invoice-agent) | Reads supplier invoices, checks them against Indian GST rules, and records nothing until a person approves | Flagged 16 of 16 faulty test invoices that contained prompt injections; the same LLM alone flagged 8 |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># myotherid
+Each README explains how the numbers were measured and where the project falls short.
+
+## Tools I use
+
+- **Agents and LLMs:** LangGraph, MCP, RAG, LLM evaluation, fine-tuning
+- **ML and vision:** PyTorch, TensorFlow, scikit-learn, LightGBM, YOLO, OpenCV
+- **Backend:** Python, SQL, FastAPI, PostgreSQL, Docker, GitHub Actions
